@@ -1,9 +1,9 @@
 [project]
 name = "radicale-server"
-version = "3.9.2"
+version = "3.9.3"
 description = "This is the radicale server instance"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "radicale[bcrypt]==3.9.2",
+    "radicale[bcrypt]==3.9.3",
 ]

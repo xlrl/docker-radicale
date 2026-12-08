@@ -1,8 +1,8 @@
 # docker-radicale
 
 [![Docker Pulls](https://img.shields.io/docker/pulls/xlrl/radicale)](https://hub.docker.com/r/xlrl/radicale)
-[![Radicale](https://img.shields.io/badge/Radicale-3.9.2-blue)](https://radicale.org)
-[![Alpine](https://img.shields.io/badge/Alpine-3.24-0D597F?logo=alpinelinux&logoColor=white)](https://hub.docker.com/_/alpine)
+[![Radicale](https://img.shields.io/badge/Radicale-3.9.3-blue)](https://radicale.org)
+[![Alpine](https://img.shields.io/badge/Alpine-3.25-0D597F?logo=alpinelinux&logoColor=white)](https://hub.docker.com/_/alpine)
 [![License: MIT](https://img.shields.io/github/license/xlrl/docker-radicale)](LICENSE)
 
 The Radicale CalDAV/CardDAV server as a Docker container.

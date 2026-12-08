@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## Version 3.9.3 (2026-12-08)
+
+- Upgrade to Radicale v3.9.3
 - `build-image.sh` tags `localhost/xlrl/radicale`
 
 ## Version 3.9.2 (2026-11-17)
