@@ -36,7 +36,7 @@ COPY --chown=radicale:radicale config.ini /var/radicale/
 RUN chmod u+x /srv/run-radicale.sh
 
 # Install Python dependencies using uv
-RUN cd /srv && uv sync
+RUN cd /srv && uv sync --locked
 
 # Expose radicale port
 EXPOSE 8000

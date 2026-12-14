@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The image installs exactly the locked Radicale packages; the build fails instead of picking newer ones
 - Image and helper scripts only use Python packages released at least 3 days ago, independent of the local uv settings
 
 ## Version 3.9.3 (2026-12-08)
