@@ -7,3 +7,7 @@ requires-python = ">=3.12"
 dependencies = [
     "radicale[bcrypt]==3.9.3",
 ]
+
+[tool.uv]
+# Only packages released at least 3 days ago (no user uv config in the image).
+exclude-newer = "3 days"

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Image and helper scripts only use Python packages released at least 3 days ago, independent of the local uv settings
+
 ## Version 3.9.3 (2026-12-08)
 
 - Upgrade to Radicale v3.9.3

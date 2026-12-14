@@ -7,3 +7,7 @@ requires-python = ">=3.12"
 dependencies = [
     "requests",
 ]
+
+[tool.uv]
+# Only packages released at least 3 days ago (overrides user/global uv config).
+exclude-newer = "3 days"
