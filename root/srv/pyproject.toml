@@ -11,3 +11,5 @@ dependencies = [
 [tool.uv]
 # Only packages released at least 3 days ago (no user uv config in the image).
 exclude-newer = "3 days"
+# Radicale is pinned on purpose: security releases go in at once.
+exclude-newer-package = { radicale = false }

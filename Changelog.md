@@ -4,6 +4,7 @@
 
 - The image installs exactly the locked Radicale packages; the build fails instead of picking newer ones
 - Image and helper scripts only use Python packages released at least 3 days ago, independent of the local uv settings
+- Radicale itself is exempt from the 3 days, so a security release can be built right away
 
 ## Version 3.9.3 (2026-12-08)
 
